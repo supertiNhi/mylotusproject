@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lotus Flower Herbarium</title>
+    <meta
+      name="description"
+      content="A mobile-first digital herbarium focused on one lotus flower specimen with habitat and seasonal notes."
+    />
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="is-loading">
+    <div class="bloom-loader" aria-hidden="true">
+      <div class="loader-lotus">
+        <span class="loader-petal petal-1"></span>
+        <span class="loader-petal petal-2"></span>
+        <span class="loader-petal petal-3"></span>
+        <span class="loader-petal petal-4"></span>
+        <span class="loader-petal petal-5"></span>
+        <span class="loader-petal petal-6"></span>
+        <span class="loader-petal petal-7"></span>
+        <span class="loader-petal petal-8"></span>
+      </div>
+    </div>
+
+    <div class="scrollspy-backdrop" aria-hidden="true"></div>
+
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Heilige Lotusblume</p>
+        <h1>Nelumbo nucifera</h1>
+        <p class="intro">Gaertn. 1788 · Nelumbonaceae</p>
+      </header>
+
+      <section class="lotus-stage" data-reveal>
+        <div class="lotus-embed lotus-model-shell">
+          <model-viewer
+            id="lotusModel"
+            class="lotus-model"
+            src="lotus_flower_blooming_animation.glb"
+            alt="3D lotus flower model"
+            camera-controls
+            touch-action="pan-y"
+            autoplay
+            animation-loop="false"
+            rotation-per-second="20deg"
+            shadow-intensity="1.8"
+            shadow-softness="0.65"
+            exposure="1.35"
+            environment-image="legacy"
+            interaction-prompt="none"
+          ></model-viewer>
+        </div>
+      </section>
+
+      <main>
+        <section id="collection" class="panel" data-reveal>
+          <div class="section-head">
+            <h2>Duftpyramide der Lotus</h2>
+            <p>Kopfnote: Lotus · Wasserlilie · Gruen, frisch und waessrig.</p>
+            <p>Herznote: Jasmin · Rose · Ylang-Ylang, cremig-blumig und warm.</p>
+            <p>Basisnote: Moschus · Sandelholz · Amber, weich, holzig und langanhaltend.</p>
+          </div>
+
+          <div class="card-grid">
+            <article class="specimen-card">
+              <h3>Extraktion in der Parfümerie</h3>
+              <p>
+                Absolue und Enfleurage bewahren den weichen Blütenton. Lösungsmittel-Extraktion ist die
+                moderne Standardmethode. CO2-Extraktion liefert die sauberste, naturidentische Duftsignatur.
+              </p>
+              <div class="aroma-graph" role="img" aria-label="Balkendiagramm mit Lotus-Duftstoffen und Molekülanteilen">
+                <h4>Duftstoffe &amp; Moleküle</h4>
+
+                <div class="graph-row">
+                  <div class="compound">
+                    <span class="dot kopf" aria-hidden="true"></span>
+                    <span>1,8-Cineol</span>
+                  </div>
+                  <div class="track" aria-hidden="true">
+                    <span class="fill kopf" style="width: 76%"></span>
+                  </div>
+                </div>
+
+                <div class="graph-row">
+                  <div class="compound">
+                    <span class="dot kopf" aria-hidden="true"></span>
+                    <span>Linalool</span>
+                  </div>
+                  <div class="track" aria-hidden="true">
+                    <span class="fill kopf" style="width: 61%"></span>
+                  </div>
+                </div>
+
+                <div class="graph-row">
+                  <div class="compound">
+                    <span class="dot herz" aria-hidden="true"></span>
+                    <span>Nerolidol</span>
+                  </div>
+                  <div class="track" aria-hidden="true">
+                    <span class="fill herz" style="width: 52%"></span>
+                  </div>
+                </div>
+
+                <div class="graph-row">
+                  <div class="compound">
+                    <span class="dot herz" aria-hidden="true"></span>
+                    <span>Benzylalkohol</span>
+                  </div>
+                  <div class="track" aria-hidden="true">
+                    <span class="fill herz" style="width: 42%"></span>
+                  </div>
+                </div>
+
+                <div class="graph-row">
+                  <div class="compound">
+                    <span class="dot basis" aria-hidden="true"></span>
+                    <span>Nuciferinalkaloide</span>
+                  </div>
+                  <div class="track" aria-hidden="true">
+                    <span class="fill basis" style="width: 31%"></span>
+                  </div>
+                </div>
+
+                <div class="graph-legend" aria-hidden="true">
+                  <span><span class="dot kopf"></span>Kopf</span>
+                  <span><span class="dot herz"></span>Herz</span>
+                  <span><span class="dot basis"></span>Basis</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel logbook" data-reveal>
+          <div class="section-head">
+            <h2>Herbarium-Etikett</h2>
+            <p>Fundort: Westbengalen, IN · 22°34'N / 88°21'O</p>
+            <p>Gesammelt: 14. Aug. 2024 · Beleg HB-2024-047</p>
+            <p>Sammler/in: A. Mueller · det. Prof. K. Bauer</p>
+          </div>
+        </section>
+
+        <section class="panel botanical-panel" data-reveal>
+          <div class="section-head">
+            <h2>Botanik &amp; Systematik</h2>
+            <p>Wissenschaftlicher Name: <strong>Nelumbo nucifera</strong></p>
+          </div>
+          <div class="taxonomy-grid">
+            <article class="taxonomy-card">
+              <h3>Taxonomische Einordnung</h3>
+              <ul>
+                <li>Familie: Nelumbonaceae</li>
+                <li>Gattung: Nelumbo</li>
+                <li>Ordnung: Proteales</li>
+              </ul>
+            </article>
+            <article class="taxonomy-card">
+              <h3>Synonyme &amp; Volksnamen</h3>
+              <ul>
+                <li>Heilige Lotusblume</li>
+                <li>Indischer Lotus</li>
+                <li>Synonyme in der Literatur: Nymphaea nelumbo (historisch)</li>
+              </ul>
+            </article>
+            <article class="taxonomy-card">
+              <h3>Ursprungsverbreitung</h3>
+              <p>Natürliche Vorkommen in weiten Teilen Asiens sowie in Australien.</p>
+              <div class="origin-tags" aria-label="Verbreitungsregionen">
+                <span>Südasien</span>
+                <span>Ostasien</span>
+                <span>Südostasien</span>
+                <span>Australien</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel morphology-panel" data-reveal>
+          <div class="section-head">
+            <h2>Morphologie</h2>
+            <p>Zentrale Merkmale der Lotusblume.</p>
+          </div>
+          <div class="morph-grid" role="list" aria-label="Morphologische Merkmale mit Illustrationen">
+            <article class="morph-card" role="listitem">
+              <figure class="morph-media">
+                <img src="img/lotus_blatt.jpg" alt="Lotusblatt mit peltater Blattform" loading="lazy" />
+              </figure>
+              <h3>Blattform</h3>
+              <p>Peltate, tellerförmige Blätter mit stark wasserabweisender Oberfläche (Lotuseffekt).</p>
+            </article>
+            <article class="morph-card" role="listitem">
+              <figure class="morph-media">
+                <img src="img/Lotusbluete.jpg" alt="Lotusblüte in voller Blüte" loading="lazy" />
+              </figure>
+              <h3>Blütenaufbau &amp; Farben</h3>
+              <p>Mehrreihige Petalen mit Farbspektrum von Weiß über Rosa bis Tiefrot.</p>
+            </article>
+            <article class="morph-card" role="listitem">
+              <figure class="morph-media">
+                <img src="img/lotus-seeds-eating-cooking_512675-519.avif" alt="Lotussamen im Fruchtstand" loading="lazy" />
+              </figure>
+              <h3>Samen &amp; Fruchtstand</h3>
+              <p>Charakteristische Samenkoepfe mit versenkten, langlebigen Samen.</p>
+            </article>
+            <article class="morph-card" role="listitem">
+              <figure class="morph-media">
+                <img src="img/Lotuswortel-groenten-Veggipedia__FitMaxWzYwMCw2MDBd.webp" alt="Lotuswurzel beziehungsweise Rhizom" loading="lazy" />
+              </figure>
+              <h3>Wurzel / Rhizom</h3>
+              <p>Kräftiges, essbares Rhizom mit Luftkammern zur Versorgung im Schlammgrund.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel ecology-panel" data-reveal>
+          <div class="section-head">
+            <h2>Ökologie</h2>
+          </div>
+          <div class="ecology-list">
+            <p><strong>Lebensraum:</strong> Flache Teiche, Reisfelder und Flussdeltas mit langsam fliessendem Wasser.</p>
+            <p><strong>Wassertiefe:</strong> Optimal meist zwischen 30 und 150 cm, je nach Sorte und Alter.</p>
+            <p><strong>Temperatur:</strong> Warmes Wasser und lange Sommerphasen fördern Blatt- und Blütenbildung.</p>
+            <p><strong>Bestäuber:</strong> Vor allem Käfer und Bienen, die den duftenden Blütenstand gezielt aufsuchen.</p>
+          </div>
+        </section>
+
+        <section class="panel culture-panel" data-reveal>
+          <div class="section-head">
+            <h2>Kulturelle &amp; symbolische Bedeutung</h2>
+          </div>
+          <div class="culture-grid">
+            <article class="culture-card">
+              <h3>Hinduismus &amp; Buddhismus</h3>
+              <p>Symbol für Reinheit, spirituelle Entfaltung und Erleuchtung trotz schlammigem Ursprung.</p>
+            </article>
+            <article class="culture-card">
+              <h3>Ägyptische Mythologie</h3>
+              <p>Assoziiert mit Wiedergeburt und Sonne, da sich die Blüte im Tagesrhythmus öffnet und schließt.</p>
+            </article>
+            <article class="culture-card">
+              <h3>Nationalsymbolik</h3>
+              <p>Die Lotusblume ist Nationalsymbol in Indien und Vietnam.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel usage-panel" data-reveal>
+          <div class="section-head">
+            <h2>Medizin, Küche &amp; Lifestyle</h2>
+          </div>
+          <div class="usage-grid">
+            <article class="usage-card">
+              <h3>Verwendete Pflanzenteile</h3>
+              <ul>
+                <li>Wurzel (Rhizom)</li>
+                <li>Samen</li>
+                <li>Blätter</li>
+                <li>Blüten</li>
+              </ul>
+            </article>
+            <article class="usage-card">
+              <h3>Traditionelle Anwendungen</h3>
+              <ul>
+                <li>Ayurveda: kühlende und ausgleichende Rezepturen</li>
+                <li>TCM: Nutzung von Samen, Rhizom und Blatt in Tees und Dekokten</li>
+              </ul>
+            </article>
+            <article class="usage-card">
+              <h3>Kulinarische Nutzung</h3>
+              <p>Lotus-Rhizom ist ein klassisches Gemüse in asiatischen Küchen, besonders in Suppen, Pfannengerichten und Pickles.</p>
+            </article>
+            <article class="usage-card">
+              <h3>Lotus als Duftnote</h3>
+              <p>Transparent, gruen-waessrig und sauber floral. Beliebt in modernen Fresh- und Spa-Kompositionen.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel perfume-panel" data-reveal>
+          <div class="section-head">
+            <h2>Lotus in der Parfümerie</h2>
+          </div>
+          <div class="perfume-carousel" data-carousel aria-label="Bildkarussell mit Lotus-Parfums">
+            <button class="carousel-btn prev" type="button" aria-label="Vorheriges Parfum">&larr;</button>
+
+            <div class="carousel-track" id="perfumeTrack" role="list">
+              <article class="perfume-slide" role="listitem">
+                <figure>
+                  <img src="img/Fig_Lotus-Flower-Perfume-by-Jo-Malone-EDC-For-Unisex-100-ml-2-e48c28db.webp" alt="Lotus Flower Perfume by Jo Malone" loading="lazy" />
+                  <figcaption><strong>Jo Malone - Lotus Flower:</strong> Transparent, luftig und sauber floral.</figcaption>
+                </figure>
+              </article>
+
+              <article class="perfume-slide" role="listitem">
+                <figure>
+                  <img src="img/dAnnam-Mooncake-04.webp" alt="d'Annam Mooncake Duftflakon" loading="lazy" />
+                  <figcaption><strong>d'Annam - Mooncake:</strong> Sanfte Lotusfacette mit weichem, modernem Profil.</figcaption>
+                </figure>
+              </article>
+
+              <article class="perfume-slide" role="listitem">
+                <figure>
+                  <img src="img/products_3535_37826943-1698210750_658x.webp" alt="Lotus-inspirierter Parfumflakon" loading="lazy" />
+                  <figcaption><strong>Lancome - Eau de Lotus:</strong> Grün-wässrige Lotusnuancen für frische Tagesdüfte.</figcaption>
+                </figure>
+              </article>
+
+              <article class="perfume-slide" role="listitem">
+                <figure>
+                  <img src="img/INCANDESSENCE%20LOTUS%20Eau%20de%20Parfum%20Spray.jpeg" alt="Incandessence Lotus Eau de Parfum Spray" loading="lazy" />
+                  <figcaption><strong>Avon – Incandessence Lotus:</strong> Weich, floraler Alltagsduft mit heller Lotusnote.</figcaption>
+                </figure>
+              </article>
+
+              <article class="perfume-slide" role="listitem">
+                <figure>
+                  <img src="img/molinard-acqua-lotus-eau-de-parfum-edp-97-5-ml.jpg" alt="Molinard Acqua Lotus Eau de Parfum" loading="lazy" />
+                  <figcaption><strong>Molinard - Acqua Lotus:</strong> Aquatisch, klar und elegant mit lotusartigem Ausklang.</figcaption>
+                </figure>
+              </article>
+            </div>
+
+            <button class="carousel-btn next" type="button" aria-label="Naechstes Parfum">&rarr;</button>
+
+            <div class="carousel-dots" role="tablist" aria-label="Parfum-Slides">
+              <button type="button" class="carousel-dot is-active" data-slide="0" aria-label="Slide 1" aria-current="true"></button>
+              <button type="button" class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
+              <button type="button" class="carousel-dot" data-slide="2" aria-label="Slide 3"></button>
+              <button type="button" class="carousel-dot" data-slide="3" aria-label="Slide 4"></button>
+              <button type="button" class="carousel-dot" data-slide="4" aria-label="Slide 5"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel feature-panel" data-reveal>
+          <div class="section-head">
+            <h2>Besondere Eigenschaften</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Lotuseffekt</h3>
+              <p>Superhydrophobe Blattoberflächen lassen Wasser und Schmutz nahezu vollständig abperlen.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Thermoregulation</h3>
+              <p>Die Blüte kann zeitweise bis etwa 35 C stabilisieren und damit Bestäuber anlocken.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Extrem langlebige Samen</h3>
+              <p>Keimfähigkeit ist in Einzelfällen noch nach über 1.000 Jahren nachweisbar.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel cultivation-panel" data-reveal>
+          <div class="section-head">
+            <h2>Anbau &amp; Pflege</h2>
+          </div>
+          <div class="care-steps" role="list">
+            <p role="listitem"><strong>Kultivierung:</strong> Im Gartenteich oder grossen Kübeln mit nährstoffreichem Substrat.</p>
+            <p role="listitem"><strong>Winterhärte:</strong> Rhizome in ausreichend tiefer Wasserzone oder frostfrei überwintern.</p>
+            <p role="listitem"><strong>Wasserpflege:</strong> Ruhiges, nährstoffarmes bis mäßig nährstoffreiches Wasser bevorzugen und Algenwachstum begrenzen.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
